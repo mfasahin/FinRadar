@@ -40,6 +40,8 @@ public final class AlertDao_Impl implements AlertDao {
 
   private final SharedSQLiteStatement __preparedStmtOfClearAllAlerts;
 
+  private final SharedSQLiteStatement __preparedStmtOfMarkAllAsRead;
+
   public AlertDao_Impl(@NonNull final RoomDatabase __db) {
     this.__db = __db;
     this.__insertionAdapterOfAlertEntity = new EntityInsertionAdapter<AlertEntity>(__db) {
@@ -85,6 +87,14 @@ public final class AlertDao_Impl implements AlertDao {
       @NonNull
       public String createQuery() {
         final String _query = "DELETE FROM alerts";
+        return _query;
+      }
+    };
+    this.__preparedStmtOfMarkAllAsRead = new SharedSQLiteStatement(__db) {
+      @Override
+      @NonNull
+      public String createQuery() {
+        final String _query = "UPDATE alerts SET isRead = 1 WHERE isRead = 0";
         return _query;
       }
     };
@@ -151,6 +161,29 @@ public final class AlertDao_Impl implements AlertDao {
           }
         } finally {
           __preparedStmtOfClearAllAlerts.release(_stmt);
+        }
+      }
+    }, $completion);
+  }
+
+  @Override
+  public Object markAllAsRead(final Continuation<? super Unit> $completion) {
+    return CoroutinesRoom.execute(__db, true, new Callable<Unit>() {
+      @Override
+      @NonNull
+      public Unit call() throws Exception {
+        final SupportSQLiteStatement _stmt = __preparedStmtOfMarkAllAsRead.acquire();
+        try {
+          __db.beginTransaction();
+          try {
+            _stmt.executeUpdateDelete();
+            __db.setTransactionSuccessful();
+            return Unit.INSTANCE;
+          } finally {
+            __db.endTransaction();
+          }
+        } finally {
+          __preparedStmtOfMarkAllAsRead.release(_stmt);
         }
       }
     }, $completion);

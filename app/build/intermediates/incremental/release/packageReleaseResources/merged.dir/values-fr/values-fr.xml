@@ -10,7 +10,7 @@
     <string name="add_save">Enregistrer</string>
     <string name="add_title">Ajouter un abonnement</string>
     <string name="add_update">Mettre à jour</string>
-    <string name="alerts_empty_body">Vous serez notifié automatiquement\nquand les prix changent.</string>
+    <string name="alerts_empty_body">Les paiements d\'abonnements à venir\nseront répertoriés ici.</string>
     <string name="alerts_empty_title">Aucune alerte</string>
     <string name="alerts_title">Alertes</string>
     <string name="app_name">FinRadar</string>

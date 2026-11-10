@@ -41,7 +41,7 @@
     <string name="add_save">保存</string>
     <string name="add_title">サブスク追加</string>
     <string name="add_update">更新</string>
-    <string name="alerts_empty_body">価格が変更されると自動的に\n通知されます。</string>
+    <string name="alerts_empty_body">今後のサブスクリプションの支払いが\nここに表示されます。</string>
     <string name="alerts_empty_title">通知なし</string>
     <string name="alerts_title">通知</string>
     <string name="app_name">FinRadar</string>

@@ -55,9 +55,9 @@ fun SettingsScreen(
 
     val versionName = remember(context) {
         try {
-            context.packageManager.getPackageInfo(context.packageName, 0).versionName ?: "1.1.1"
+            context.packageManager.getPackageInfo(context.packageName, 0).versionName ?: "1.1.2"
         } catch (e: Exception) {
-            "1.1.1"
+            "1.1.2"
         }
     }
 

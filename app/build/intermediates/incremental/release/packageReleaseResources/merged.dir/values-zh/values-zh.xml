@@ -10,7 +10,7 @@
     <string name="add_save">保存</string>
     <string name="add_title">添加订阅</string>
     <string name="add_update">更新</string>
-    <string name="alerts_empty_body">价格变动时将自动通知您。</string>
+    <string name="alerts_empty_body">即将到期的订阅付款将在此处列出。</string>
     <string name="alerts_empty_title">暂无提醒</string>
     <string name="alerts_title">提醒</string>
     <string name="app_name">FinRadar</string>
