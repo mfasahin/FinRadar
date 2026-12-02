@@ -35,11 +35,14 @@ jobs:
           chmod +x gradlew
 
       - name: Decode Keystore
-        if: ${{ env.SIGNING_KEY != '' }}
         env:
           SIGNING_KEY: ${{ secrets.SIGNING_KEY }}
         run: |
-          echo "$SIGNING_KEY" | base64 --decode > app/release.keystore
+          if [ -z "$SIGNING_KEY" ]; then
+            echo "::error::SIGNING_KEY secret tanımlı değil! GitHub Repo Settings -> Secrets and variables -> Actions kısmından ekleyin."
+            exit 1
+          fi
+          echo "$SIGNING_KEY" | tr -d '\r\n' | base64 --decode > app/release.keystore
 
       - name: Build Release APK & Bundle
         run: ./gradlew assembleRelease bundleRelease --stacktrace
