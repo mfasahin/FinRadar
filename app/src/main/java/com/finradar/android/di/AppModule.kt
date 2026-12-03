@@ -15,8 +15,7 @@ import dagger.Provides
 import dagger.hilt.InstallIn
 import dagger.hilt.android.qualifiers.ApplicationContext
 import dagger.hilt.components.SingletonComponent
-import net.sqlcipher.database.SQLiteDatabase
-import net.sqlcipher.database.SupportFactory
+import net.zetetic.database.sqlcipher.SupportOpenHelperFactory
 import javax.inject.Singleton
 
 @Module
@@ -26,9 +25,9 @@ object AppModule {
     @Provides
     @Singleton
     fun provideAppDatabase(@ApplicationContext context: Context): AppDatabase {
-        SQLiteDatabase.loadLibs(context)
+        System.loadLibrary("sqlcipher")
         val passphrase = SecurityUtils.getDatabasePassphrase(context)
-        val factory = SupportFactory(SQLiteDatabase.getBytes(passphrase.toCharArray()))
+        val factory = SupportOpenHelperFactory(passphrase.toByteArray(Charsets.UTF_8))
 
         return Room.databaseBuilder(
             context,

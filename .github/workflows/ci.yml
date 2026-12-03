@@ -21,11 +21,11 @@ jobs:
           distribution: 'temurin'
           java-version: '17'
 
-      # Gradle 8.6'yı doğrudan yükler (Wrapper JAR eksik olsa dahi çalışır)
+      # Gradle 8.11.1'i doğrudan yükler (AGP 8.10.0 + API 36 uyumlu)
       - name: Setup Gradle
         uses: gradle/actions/setup-gradle@v3
         with:
-          gradle-version: '8.6'
+          gradle-version: '8.11.1'
 
       # Wrapper eksikse otomatik üret ve izin ver
       - name: Ensure Gradle Wrapper
