@@ -37,7 +37,7 @@
     <string name="add_update">Обновить</string>
     <string name="alerts_title">Оповещения</string>
     <string name="alerts_empty_title">Нет оповещений</string>
-    <string name="alerts_empty_body">Предстоящие платежи по подпискам\nбудут перечислены здесь.</string>
+    <string name="alerts_empty_body">Вы получите уведомление\nпри изменении цен.</string>
     <string name="settings_title">Настройки</string>
     <string name="settings_appearance">ВНЕШНИЙ ВИД</string>
     <string name="settings_dark_mode">Тёмная тема</string>
@@ -57,7 +57,7 @@
     <string name="notif_reminder_title">Напоминание: %s</string>
     <string name="notif_reminder_today">Оплата сегодня! Сумма: %s</string>
     <string name="notif_reminder_tomorrow">Оплата завтра! Сумма: %s</string>
-    <string name="notif_reminder_days">Оплата через %d дней! Сумма: %s</string>
+    <string name="notif_reminder_days">Оплата через %1$d дней! Сумма: %2$s</string>
 
 
     <!-- Next payment date -->
@@ -87,14 +87,20 @@
     <string name="onboarding_view_privacy_policy">Посмотреть политику конфиденциальности</string>
 
     <!-- Onboarding Features -->
-    <string name="onboarding_feature_1_title">Автоматическое обнаружение</string>
-    <string name="onboarding_feature_1_desc">Автоматически сканирует ваши подписки, считывая банковские уведомления.</string>
-    <string name="onboarding_feature_2_title">Оповещения о повышении цен</string>
-    <string name="onboarding_feature_2_desc">Получайте мгновенные уведомления при изменении стоимости ваших подписок.</string>
+    <string name="onboarding_feature_1_title">Ручное ведение</string>
+    <string name="onboarding_feature_1_desc">Добавляйте и обновляйте подписки в одном месте.</string>
+    <string name="onboarding_feature_2_title">Напоминания об оплате</string>
+    <string name="onboarding_feature_2_desc">Получайте напоминания о предстоящих платежах.</string>
     <string name="onboarding_feature_3_title">Полная конфиденциальность</string>
     <string name="onboarding_feature_3_desc">Никакие данные не отправляются на сервер. Всё остается на вашем устройстве.</string>
 
-    <string name="onboarding_start_button">Разрешить уведомления и начать</string>
+    <string name="onboarding_start_button">Начать</string>
 
     <string name="settings_privacy_policy">Политика конфиденциальности</string>
+    <string name="alerts_clear_all">Удалить все</string>
+    <string name="add_monthly_total_preview">Новая сумма за месяц: %1$s (+%2$s)</string>
+    <string name="alerts_delete">Удалить</string>
+    <string name="stats_active_count">Активные подписки</string>
+    <string name="stats_monthly_spend">Расходы за месяц</string>
+    <string name="onboarding_continue_manual">Продолжить вручную</string>
 </resources>

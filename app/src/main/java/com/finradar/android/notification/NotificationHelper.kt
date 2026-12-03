@@ -18,26 +18,15 @@ object NotificationHelper {
     private const val CHANNEL_NAME = "Ödeme Hatırlatıcıları"
 
     fun createChannel(context: Context) {
-        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
-            val channel = NotificationChannel(
-                CHANNEL_ID,
-                CHANNEL_NAME,
-                NotificationManager.IMPORTANCE_DEFAULT
-            ).apply {
-                description = "Yaklaşan abonelik ödemesi bildirimleri"
-            }
-            val nm = context.getSystemService(Context.NOTIFICATION_SERVICE) as NotificationManager
-            nm.createNotificationChannel(channel)
+        val channel = NotificationChannel(
+            CHANNEL_ID,
+            CHANNEL_NAME,
+            NotificationManager.IMPORTANCE_DEFAULT
+        ).apply {
+            description = "Yaklaşan abonelik ödemesi bildirimleri"
         }
-    }
-
-    fun isNotificationListenerEnabled(context: Context): Boolean {
-        val packageName = context.packageName
-        val flat = android.provider.Settings.Secure.getString(
-            context.contentResolver,
-            "enabled_notification_listeners"
-        )
-        return flat?.contains(packageName) == true
+        val nm = context.getSystemService(Context.NOTIFICATION_SERVICE) as NotificationManager
+        nm.createNotificationChannel(channel)
     }
 
     fun sendPaymentReminder(
@@ -67,7 +56,7 @@ object NotificationHelper {
             )
 
             val notification = NotificationCompat.Builder(context, CHANNEL_ID)
-                .setSmallIcon(android.R.drawable.ic_dialog_info) // System default icon for safety
+                .setSmallIcon(android.R.drawable.ic_dialog_info)
                 .setContentTitle(title)
                 .setContentText(body)
                 .setStyle(NotificationCompat.BigTextStyle().bigText(body))
@@ -81,5 +70,4 @@ object NotificationHelper {
             android.util.Log.e("NotificationHelper", "failed to send notification", e)
         }
     }
-
 }

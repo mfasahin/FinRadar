@@ -37,7 +37,7 @@
     <string name="add_update">Actualizar</string>
     <string name="alerts_title">Alertas</string>
     <string name="alerts_empty_title">Sin alertas</string>
-    <string name="alerts_empty_body">Los pagos de suscripciones próximos\nse enumerarán aquí.</string>
+    <string name="alerts_empty_body">Le notificaremos automáticamente\ncuando cambien los precios.</string>
     <string name="settings_title">Ajustes</string>
     <string name="settings_appearance">APARIENCIA</string>
     <string name="settings_dark_mode">Modo oscuro</string>
@@ -57,7 +57,7 @@
     <string name="notif_reminder_title">Recordatorio de pago: %s</string>
     <string name="notif_reminder_today">¡Pago vence hoy! Importe: %s</string>
     <string name="notif_reminder_tomorrow">¡Pago vence mañana! Importe: %s</string>
-    <string name="notif_reminder_days">¡Pago en %d días! Importe: %s</string>
+    <string name="notif_reminder_days">¡Pago en %1$d días! Importe: %2$s</string>
 
 
     <!-- Next payment date -->
@@ -87,14 +87,20 @@
     <string name="onboarding_view_privacy_policy">Ver Política de Privacidad</string>
 
     <!-- Onboarding Features -->
-    <string name="onboarding_feature_1_title">Detección Automática</string>
-    <string name="onboarding_feature_1_desc">Escanea automáticamente sus suscripciones leyendo las notificaciones bancarias.</string>
-    <string name="onboarding_feature_2_title">Alertas de Aumento</string>
-    <string name="onboarding_feature_2_desc">Reciba notificaciones instantáneas cuando aumente el precio de su suscripción.</string>
+    <string name="onboarding_feature_1_title">Seguimiento manual</string>
+    <string name="onboarding_feature_1_desc">Añade y actualiza tus suscripciones en un solo lugar.</string>
+    <string name="onboarding_feature_2_title">Recordatorios de pago</string>
+    <string name="onboarding_feature_2_desc">Recibe recordatorios antes de tus próximas fechas de pago.</string>
     <string name="onboarding_feature_3_title">Totalmente Privado</string>
     <string name="onboarding_feature_3_desc">No se envían datos a ningún servidor. Todo permanece en su dispositivo.</string>
 
-    <string name="onboarding_start_button">Conceder Permiso de Notificaciones y Empezar</string>
+    <string name="onboarding_start_button">Empezar</string>
 
     <string name="settings_privacy_policy">Política de Privacidad</string>
+    <string name="alerts_clear_all">Borrar todo</string>
+    <string name="add_monthly_total_preview">Nuevo total mensual: %1$s (+%2$s)</string>
+    <string name="alerts_delete">Eliminar</string>
+    <string name="stats_active_count">Suscripciones activas</string>
+    <string name="stats_monthly_spend">Gasto mensual</string>
+    <string name="onboarding_continue_manual">Continuar manualmente</string>
 </resources>

@@ -1,7 +1,5 @@
 package com.finradar.android.presentation.navigation
 
-import android.content.Intent
-import android.provider.Settings
 import androidx.annotation.StringRes
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.*
@@ -21,7 +19,6 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.vector.ImageVector
-import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
@@ -45,7 +42,6 @@ import com.finradar.android.presentation.subscriptions.AddSubscriptionScreen
 import com.finradar.android.presentation.subscriptions.SubscriptionsScreen
 import com.finradar.android.ui.theme.*
 import androidx.hilt.navigation.compose.hiltViewModel
-import kotlinx.coroutines.delay
 
 data class BottomNavItem(
     val screen: Screen,
@@ -66,38 +62,22 @@ fun FinRadarNavGraph(
     navController: NavHostController,
     viewModel: SettingsViewModel = hiltViewModel()
 ) {
-    val context = LocalContext.current
     val navBackStackEntry by navController.currentBackStackEntryAsState()
     val currentDest = navBackStackEntry?.destination
     
     val onboardingCompleted by viewModel.isOnboardingCompleted.collectAsState()
     
-    // Timeout: if DataStore never emits, show content after 2s to avoid black screen
-    var loadingTimeout by remember { mutableStateOf(false) }
-    LaunchedEffect(Unit) {
-        delay(2000)
-        loadingTimeout = true
-    }
-    val showContent = (onboardingCompleted != null) || loadingTimeout
-    
-    // 1. Loading state
-    if (!showContent) {
-        Box(
-            modifier = Modifier
-                .fillMaxSize()
-                .background(MaterialTheme.colorScheme.surface),
-            contentAlignment = Alignment.Center
-        ) {
-            CircularProgressIndicator(color = MaterialTheme.colorScheme.primary)
+    // 1. Loading state skip (prevents flicker)
+    if (onboardingCompleted == null) {
+        Box(modifier = Modifier.fillMaxSize().background(BgDeep), contentAlignment = Alignment.Center) {
+            CircularProgressIndicator(color = BrandFrom)
         }
         return
     }
-    
-    val resolvedOnboarding = onboardingCompleted ?: false
 
-    // 2. Auto-skip if permission already granted (even if flag is false)
-    val startDest = remember(resolvedOnboarding) {
-        if (resolvedOnboarding == true || viewModel.isPermissionGranted()) {
+    // 2. Onboarding tamamlandıysa direkt Dashboard'a git
+    val startDest = remember(onboardingCompleted) {
+        if (onboardingCompleted == true) {
             Screen.Dashboard.route
         } else {
             Screen.Onboarding.route
@@ -168,7 +148,6 @@ fun FinRadarNavGraph(
                 OnboardingScreen(
                     onPermissionsGranted = {
                         viewModel.setOnboardingCompleted()
-                        context.startActivity(Intent(Settings.ACTION_NOTIFICATION_LISTENER_SETTINGS))
                         navController.navigate(Screen.Dashboard.route) {
                             popUpTo(Screen.Onboarding.route) { inclusive = true }
                         }

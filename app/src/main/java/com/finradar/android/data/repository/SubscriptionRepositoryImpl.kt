@@ -45,10 +45,11 @@ class SubscriptionRepositoryImpl @Inject constructor(
         id = id,
         name = name,
         averageAmount = averageAmount,
+        totalPaidAmount = totalPaidAmount,
+        paymentCount = paymentCount,
         lastPaymentDate = lastPaymentDate,
         nextPaymentDate = nextPaymentDate,
         category = category,
-        currency = currency,
         isActive = isActive
     )
 
@@ -56,10 +57,11 @@ class SubscriptionRepositoryImpl @Inject constructor(
         id = id,
         name = name,
         averageAmount = averageAmount,
+        totalPaidAmount = if (totalPaidAmount > 0) totalPaidAmount else averageAmount,
+        paymentCount = if (paymentCount > 0) paymentCount else 1,
         lastPaymentDate = lastPaymentDate,
         nextPaymentDate = nextPaymentDate,
         category = category,
-        currency = currency,
         isActive = isActive
     )
 }

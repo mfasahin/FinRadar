@@ -16,7 +16,7 @@ import java.util.concurrent.TimeUnit
 import javax.inject.Inject
 
 data class DashboardUiState(
-    val totalSpendByCurrency: Map<String, Double> = emptyMap(),
+    val totalMonthlySpend: Double = 0.0,
     val totalActiveCount: Int = 0,
     val topSubscriptions: List<Subscription> = emptyList(),
     val upcomingPayments: List<Subscription> = emptyList(),
@@ -50,9 +50,8 @@ class DashboardViewModel @Inject constructor(
         subscriptionRepository.getActiveSubscriptions(),
         alertRepository.getUnreadAlertCount()
     ) { subscriptions, alertCount ->
-        val today = System.currentTimeMillis()
         DashboardUiState(
-            totalSpendByCurrency = subscriptions.groupBy { it.currency }.mapValues { (_, subs) -> subs.sumOf { it.averageAmount } },
+            totalMonthlySpend  = subscriptions.sumOf { it.averageAmount },
             totalActiveCount   = subscriptions.size,
             topSubscriptions   = subscriptions.sortedByDescending { it.averageAmount }.take(3),
             upcomingPayments   = subscriptions

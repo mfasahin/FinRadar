@@ -37,7 +37,7 @@
     <string name="add_update">更新</string>
     <string name="alerts_title">通知</string>
     <string name="alerts_empty_title">通知なし</string>
-    <string name="alerts_empty_body">今後のサブスクリプションの支払いが\nここに表示されます。</string>
+    <string name="alerts_empty_body">価格が変更されると自動的に\n通知されます。</string>
     <string name="settings_title">設定</string>
     <string name="settings_appearance">外観</string>
     <string name="settings_dark_mode">ダークモード</string>
@@ -57,7 +57,7 @@
     <string name="notif_reminder_title">%s 支払いリマインダー</string>
     <string name="notif_reminder_today">今日が支払日です！金額：%s</string>
     <string name="notif_reminder_tomorrow">明日が支払日です！金額：%s</string>
-    <string name="notif_reminder_days">%d日後に支払い！金額：%s</string>
+    <string name="notif_reminder_days">%1$d日後に支払い！金額：%2$s</string>
 
 
     <!-- Next payment date -->
@@ -87,14 +87,20 @@
     <string name="onboarding_view_privacy_policy">プライバシーポリシーを表示</string>
 
     <!-- Onboarding Features -->
-    <string name="onboarding_feature_1_title">自動検出</string>
-    <string name="onboarding_feature_1_desc">銀行の通知を読み取ってサブスクリプションを自動的にスキャンします。</string>
-    <string name="onboarding_feature_2_title">値上げアラート</string>
-    <string name="onboarding_feature_2_desc">サブスクリプションの価格が上がったときに即座に通知を受け取ります。</string>
+    <string name="onboarding_feature_1_title">手動で管理</string>
+    <string name="onboarding_feature_1_desc">サブスクリプションを追加・更新して一か所で管理できます。</string>
+    <string name="onboarding_feature_2_title">支払いリマインダー</string>
+    <string name="onboarding_feature_2_desc">次回の支払い日が近づくと通知を受け取れます。</string>
     <string name="onboarding_feature_3_title">完全なプライバシー</string>
     <string name="onboarding_feature_3_desc">データがサーバーに送信されることはありません。すべてはデバイス内にあります。</string>
 
-    <string name="onboarding_start_button">通知権限を許可して開始</string>
+    <string name="onboarding_start_button">はじめる</string>
 
     <string name="settings_privacy_policy">プライバシーポリシー</string>
+    <string name="alerts_clear_all">すべて削除</string>
+    <string name="add_monthly_total_preview">新しい月額合計：%1$s（+%2$s）</string>
+    <string name="alerts_delete">削除</string>
+    <string name="stats_active_count">有効なサブスクリプション</string>
+    <string name="stats_monthly_spend">月間支出</string>
+    <string name="onboarding_continue_manual">手動で続行</string>
 </resources>

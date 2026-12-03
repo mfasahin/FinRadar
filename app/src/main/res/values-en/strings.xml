@@ -40,6 +40,7 @@
     <string name="add_name_label">Subscription Name</string>
     <string name="add_name_hint">Netflix, Spotify, etc.</string>
     <string name="add_amount_label">Monthly Amount (₺)</string>
+    <string name="add_monthly_total_preview">New monthly total: %1$s (+%2$s)</string>
     <string name="add_category_label">Category</string>
     <string name="add_save">Save</string>
     <string name="add_update">Update</string>
@@ -47,7 +48,7 @@
     <!-- Alerts -->
     <string name="alerts_title">Alerts</string>
     <string name="alerts_empty_title">No Alerts</string>
-    <string name="alerts_empty_body">Approaching subscription payments\nwill be listed here.</string>
+    <string name="alerts_empty_body">You\'ll be notified automatically\nwhen prices change.</string>
     <string name="alerts_clear_all">Clear All</string>
     <string name="alerts_delete">Delete</string>
 
@@ -71,7 +72,7 @@
     <string name="notif_reminder_title">%s payment reminder</string>
     <string name="notif_reminder_today">Payment due today! Amount: %s</string>
     <string name="notif_reminder_tomorrow">Payment due tomorrow! Amount: %s</string>
-    <string name="notif_reminder_days">Payment in %d days! Amount: %s</string>
+    <string name="notif_reminder_days">Payment in %1$d days! Amount: %2$s</string>
 
 
     <!-- Next payment date -->
@@ -104,22 +105,15 @@
     <string name="onboarding_view_privacy_policy">View Privacy Policy</string>
 
     <!-- Onboarding Features -->
-    <string name="onboarding_feature_1_title">Automatic Detection</string>
-    <string name="onboarding_feature_1_desc">Automatically scans your subscriptions by reading bank notifications.</string>
-    <string name="onboarding_feature_2_title">Price Change Alerts</string>
-    <string name="onboarding_feature_2_desc">Get notified instantly when your subscription price increases.</string>
+    <string name="onboarding_feature_1_title">Manual Tracking</string>
+    <string name="onboarding_feature_1_desc">Add and update your subscriptions yourself in one place.</string>
+    <string name="onboarding_feature_2_title">Payment Reminders</string>
+    <string name="onboarding_feature_2_desc">Get reminders before your upcoming payment dates.</string>
     <string name="onboarding_feature_3_title">Fully Private</string>
     <string name="onboarding_feature_3_desc">No data is sent to any server. Everything stays on your device.</string>
 
-    <string name="onboarding_start_button">Grant Notification Permission &amp; Start</string>
+    <string name="onboarding_start_button">Get Started</string>
     <string name="onboarding_continue_manual">Continue Manually</string>
-
-    <!-- Pending subscription (SMS detected) -->
-    <string name="pending_sub_title">Subscription detected</string>
-    <string name="pending_sub_message">"%s" — %s TL/mo\nDo you want to save this subscription?</string>
-    <string name="pending_sub_save">Save</string>
-    <string name="pending_sub_dismiss">Cancel</string>
-    <string name="settings_test_pending_dialog">Test subscription dialog</string>
 
     <string name="settings_privacy_policy">Privacy Policy</string>
 </resources>

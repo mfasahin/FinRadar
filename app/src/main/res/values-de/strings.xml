@@ -37,7 +37,7 @@
     <string name="add_update">Aktualisieren</string>
     <string name="alerts_title">Benachrichtigungen</string>
     <string name="alerts_empty_title">Keine Benachrichtigungen</string>
-    <string name="alerts_empty_body">Anstehende Abonnementzahlungen\nwerden hier aufgeführt.</string>
+    <string name="alerts_empty_body">Sie werden automatisch benachrichtigt,\nwenn sich Preise ändern.</string>
     <string name="settings_title">Einstellungen</string>
     <string name="settings_appearance">ERSCHEINUNGSBILD</string>
     <string name="settings_dark_mode">Dunkelmodus</string>
@@ -57,7 +57,7 @@
     <string name="notif_reminder_title">%s Zahlungserinnerung</string>
     <string name="notif_reminder_today">Zahlung heute fällig! Betrag: %s</string>
     <string name="notif_reminder_tomorrow">Zahlung morgen fällig! Betrag: %s</string>
-    <string name="notif_reminder_days">Zahlung in %d Tagen! Betrag: %s</string>
+    <string name="notif_reminder_days">Zahlung in %1$d Tagen! Betrag: %2$s</string>
 
 
     <!-- Next payment date -->
@@ -87,14 +87,20 @@
     <string name="onboarding_view_privacy_policy">Datenschutzerklärung anzeigen</string>
 
     <!-- Onboarding Features -->
-    <string name="onboarding_feature_1_title">Automatische Erkennung</string>
-    <string name="onboarding_feature_1_desc">Scannt Ihre Abonnements automatisch durch das Lesen von Bankbenachrichtigungen.</string>
-    <string name="onboarding_feature_2_title">Preiswarnungen</string>
-    <string name="onboarding_feature_2_desc">Lassen Sie sich sofort benachrichtigen, wenn sich Ihre Abonnementspreise ändern.</string>
+    <string name="onboarding_feature_1_title">Manuelle Verwaltung</string>
+    <string name="onboarding_feature_1_desc">Fügen Sie Abonnements hinzu und verwalten Sie sie an einem Ort.</string>
+    <string name="onboarding_feature_2_title">Zahlungserinnerungen</string>
+    <string name="onboarding_feature_2_desc">Erhalten Sie Erinnerungen vor anstehenden Zahlungsterminen.</string>
     <string name="onboarding_feature_3_title">Vollständige Privatsphäre</string>
     <string name="onboarding_feature_3_desc">Es werden keine Daten an Server gesendet. Alles bleibt auf Ihrem Gerät.</string>
 
-    <string name="onboarding_start_button">Benachrichtigungsberechtigung erteilen &amp; Starten</string>
+    <string name="onboarding_start_button">Loslegen</string>
 
     <string name="settings_privacy_policy">Datenschutzerklärung</string>
+    <string name="alerts_clear_all">Alle löschen</string>
+    <string name="add_monthly_total_preview">Neue monatliche Summe: %1$s (+%2$s)</string>
+    <string name="alerts_delete">Löschen</string>
+    <string name="stats_active_count">Aktive Abonnements</string>
+    <string name="stats_monthly_spend">Monatliche Ausgaben</string>
+    <string name="onboarding_continue_manual">Manuell fortfahren</string>
 </resources>

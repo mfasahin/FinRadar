@@ -3,19 +3,15 @@ package com.finradar.android.presentation.settings
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.*
-import androidx.compose.foundation.rememberScrollState
-import androidx.compose.foundation.verticalScroll
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
-import androidx.compose.foundation.Image
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalContext
-import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
@@ -52,14 +48,6 @@ fun SettingsScreen(
     val context   = LocalContext.current
     val scope     = rememberCoroutineScope()
     val currentLang = supportedLanguages.find { it.code == langCode } ?: supportedLanguages.first()
-
-    val versionName = remember(context) {
-        try {
-            context.packageManager.getPackageInfo(context.packageName, 0).versionName ?: "1.1.2"
-        } catch (e: Exception) {
-            "1.1.2"
-        }
-    }
 
     if (showLangSheet) {
         ModalBottomSheet(
@@ -140,8 +128,7 @@ fun SettingsScreen(
             modifier = Modifier
                 .fillMaxSize()
                 .padding(padding)
-                .padding(horizontal = 20.dp)
-                .verticalScroll(rememberScrollState()),
+                .padding(horizontal = 20.dp),
             verticalArrangement = Arrangement.spacedBy(16.dp)
         ) {
             Spacer(Modifier.height(4.dp))
@@ -249,8 +236,7 @@ fun SettingsScreen(
                 Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
                     InfoRow(label = stringResource(R.string.settings_app_name_label), value = "FinRadar")
                     HorizontalDivider(color = BgStroke, thickness = 0.5.dp)
-                    InfoRow(label = stringResource(R.string.settings_version), value = versionName)
-
+                    InfoRow(label = stringResource(R.string.settings_version), value = "1.0.0")
                     HorizontalDivider(color = BgStroke, thickness = 0.5.dp)
                     Row(
                         modifier = Modifier
@@ -267,23 +253,19 @@ fun SettingsScreen(
             }
 
             Spacer(Modifier.weight(1f))
-            Column(
+            Box(
                 modifier = Modifier
                     .fillMaxWidth()
-                    .padding(vertical = 32.dp),
-                horizontalAlignment = Alignment.CenterHorizontally,
-                verticalArrangement = Arrangement.spacedBy(8.dp)
+                    .clip(RoundedCornerShape(20.dp))
+                    .background(Brush.linearGradient(listOf(BrandFrom, BrandMid)))
+                    .padding(24.dp),
+                contentAlignment = Alignment.Center
             ) {
-                Image(
-                    painter = painterResource(id = R.drawable.app_logo),
-                    contentDescription = null,
-                    modifier = Modifier
-                        .size(64.dp)
-                        .clip(RoundedCornerShape(16.dp))
-                )
-                Text("FinRadar", color = TextHigh, fontWeight = FontWeight.Black, fontSize = 18.sp)
-                Text(stringResource(R.string.settings_tagline), color = TextMed, fontSize = 12.sp)
-                Text("v$versionName", color = TextLow, fontSize = 11.sp)
+                Column(horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(4.dp)) {
+                    Text("💙", fontSize = 28.sp)
+                    Text("FinRadar", color = Color.White, fontWeight = FontWeight.Black, fontSize = 18.sp)
+                    Text(stringResource(R.string.settings_tagline), color = Color.White.copy(alpha = 0.75f), fontSize = 12.sp)
+                }
             }
             Spacer(Modifier.height(16.dp))
         }

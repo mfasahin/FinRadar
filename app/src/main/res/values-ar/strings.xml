@@ -37,7 +37,7 @@
     <string name="add_update">تحديث</string>
     <string name="alerts_title">التنبيهات</string>
     <string name="alerts_empty_title">لا توجد تنبيهات</string>
-    <string name="alerts_empty_body">سيتم إدراج مدفوعات الاشتراكات\nالقادمة هنا.</string>
+    <string name="alerts_empty_body">ستتلقى إشعاراً تلقائياً\nعند تغيير الأسعار.</string>
     <string name="settings_title">الإعدادات</string>
     <string name="settings_appearance">المظهر</string>
     <string name="settings_dark_mode">الوضع الداكن</string>
@@ -57,7 +57,7 @@
     <string name="notif_reminder_title">تذكير دفع: %s</string>
     <string name="notif_reminder_today">موعد الدفع اليوم! المبلغ: %s</string>
     <string name="notif_reminder_tomorrow">موعد الدفع غداً! المبلغ: %s</string>
-    <string name="notif_reminder_days">الدفع خلال %d أيام! المبلغ: %s</string>
+    <string name="notif_reminder_days">الدفع خلال %1$d أيام! المبلغ: %2$s</string>
 
 
     <!-- Next payment date -->
@@ -87,14 +87,20 @@
     <string name="onboarding_view_privacy_policy">عرض سياسة الخصوصية</string>
 
     <!-- Onboarding Features -->
-    <string name="onboarding_feature_1_title">كشف تلقائي</string>
-    <string name="onboarding_feature_1_desc">يفحص اشتراكاتك تلقائيًا عن طريق قراءة إشعارات البنك.</string>
-    <string name="onboarding_feature_2_title">تنبيهات الزيادة</string>
-    <string name="onboarding_feature_2_desc">احصل على إشعار فور زيادة سعر اشتراكك.</string>
+    <string name="onboarding_feature_1_title">متابعة يدوية</string>
+    <string name="onboarding_feature_1_desc">أضف اشتراكاتك وحدّثها من مكان واحد.</string>
+    <string name="onboarding_feature_2_title">تذكيرات الدفع</string>
+    <string name="onboarding_feature_2_desc">احصل على تذكيرات قبل مواعيد الدفع القادمة.</string>
     <string name="onboarding_feature_3_title">خصوصية كاملة</string>
     <string name="onboarding_feature_3_desc">لا يتم إرسال أي بيانات إلى أي خادم. كل شيء يبقى على جهازك.</string>
 
-    <string name="onboarding_start_button">منح إذن الإشعارات والبدء</string>
+    <string name="onboarding_start_button">ابدأ</string>
     
     <string name="settings_privacy_policy">سياسة الخصوصية</string>
+    <string name="alerts_clear_all">مسح الكل</string>
+    <string name="add_monthly_total_preview">الإجمالي الشهري الجديد: %1$s (+%2$s)</string>
+    <string name="alerts_delete">حذف</string>
+    <string name="stats_active_count">الاشتراكات النشطة</string>
+    <string name="stats_monthly_spend">الإنفاق الشهري</string>
+    <string name="onboarding_continue_manual">متابعة يدويًا</string>
 </resources>
