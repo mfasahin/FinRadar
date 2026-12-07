@@ -44,6 +44,10 @@ class MainActivity : ComponentActivity() {
 
     private val settingsViewModel: SettingsViewModel by viewModels()
 
+    private val notificationPermissionLauncher = registerForActivityResult(
+        ActivityResultContracts.RequestPermission()
+    ) {}
+
     override fun attachBaseContext(newBase: Context) {
         val langCode = newBase.getSharedPreferences("lang_pref", Context.MODE_PRIVATE)
             .getString("lang", "tr") ?: "tr"
@@ -63,8 +67,7 @@ class MainActivity : ComponentActivity() {
             ContextCompat.checkSelfPermission(this, Manifest.permission.POST_NOTIFICATIONS)
                 != PackageManager.PERMISSION_GRANTED
         ) {
-            registerForActivityResult(ActivityResultContracts.RequestPermission()) {}
-                .launch(Manifest.permission.POST_NOTIFICATIONS)
+            notificationPermissionLauncher.launch(Manifest.permission.POST_NOTIFICATIONS)
         }
 
         // Günlük ödeme hatırlatıcısını öğlen 12:00'de tetiklenecek şekilde planla

@@ -236,7 +236,7 @@ fun SettingsScreen(
                 Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
                     InfoRow(label = stringResource(R.string.settings_app_name_label), value = "FinRadar")
                     HorizontalDivider(color = BgStroke, thickness = 0.5.dp)
-                    InfoRow(label = stringResource(R.string.settings_version), value = "1.0.0")
+                    InfoRow(label = stringResource(R.string.settings_version), value = "1.2.5")
                     HorizontalDivider(color = BgStroke, thickness = 0.5.dp)
                     Row(
                         modifier = Modifier
