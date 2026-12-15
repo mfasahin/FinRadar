@@ -12,11 +12,11 @@
     <string name="dashboard_active">有效</string>
     <string name="dashboard_top_subs">最贵订阅</string>
     <string name="dashboard_see_all">查看全部</string>
-    <string name="dashboard_empty">暂无订阅。\n请启用银行通知。</string>
+    <string name="dashboard_empty">暂无订阅。\n请通过+按钮添加。</string>
     <string name="subs_title">订阅</string>
     <string name="subs_search_hint">搜索订阅…</string>
     <string name="subs_empty_title">暂无订阅</string>
-    <string name="subs_empty_body">通过+按钮手动添加\n或启用短信通知。</string>
+    <string name="subs_empty_body">通过右下角的+按钮\n手动添加订阅。</string>
     <string name="subs_no_results">无结果</string>
     <string name="subs_per_month">/ 月</string>
     <string name="subs_general">常规</string>
@@ -37,7 +37,7 @@
     <string name="add_update">更新</string>
     <string name="alerts_title">提醒</string>
     <string name="alerts_empty_title">暂无提醒</string>
-    <string name="alerts_empty_body">价格变动时将自动通知您。</string>
+    <string name="alerts_empty_body">即将到期的付款提醒\n将显示在这里。</string>
     <string name="settings_title">设置</string>
     <string name="settings_appearance">外观</string>
     <string name="settings_dark_mode">深色模式</string>
@@ -87,14 +87,21 @@
     <string name="onboarding_view_privacy_policy">查看隐私政策</string>
 
     <!-- Onboarding Features -->
-    <string name="onboarding_feature_1_title">自动检测</string>
-    <string name="onboarding_feature_1_desc">通过读取银行通知自动扫描您的订阅。</string>
-    <string name="onboarding_feature_2_title">涨价提醒</string>
-    <string name="onboarding_feature_2_desc">当您的订阅价格上涨时，立即获得通知。</string>
+    <string name="onboarding_feature_1_title">轻松管理</string>
+    <string name="onboarding_feature_1_desc">轻松添加、编辑和跟踪您的订阅。</string>
+    <string name="onboarding_feature_2_title">付款提醒</string>
+    <string name="onboarding_feature_2_desc">付款日期临近时，将在12:00自动通知您。</string>
     <string name="onboarding_feature_3_title">完全私密</string>
     <string name="onboarding_feature_3_desc">没有任何数据被发送到服务器。一切都保留在您的设备上。</string>
 
-    <string name="onboarding_start_button">授予通知权限并开始</string>
+    <string name="onboarding_start_button">开始</string>
 
     <string name="settings_privacy_policy">隐私政策</string>
+
+    <!-- Previously missing (fell back to Turkish) -->
+    <string name="alerts_clear_all">全部清除</string>
+    <string name="alerts_delete">删除</string>
+    <string name="onboarding_continue_manual">跳过</string>
+    <string name="stats_active_count">活跃订阅</string>
+    <string name="stats_monthly_spend">每月支出</string>
 </resources>

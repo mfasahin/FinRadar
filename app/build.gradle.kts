@@ -13,8 +13,8 @@ android {
         applicationId = "com.finradar.android"
         minSdk = 26
         targetSdk = 36
-        versionCode = 15
-        versionName = "1.2.6"
+        versionCode = 17
+        versionName = "1.2.8"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         vectorDrawables {
@@ -53,6 +53,7 @@ android {
     }
     buildFeatures {
         compose = true
+        buildConfig = true
     }
     composeOptions {
         kotlinCompilerExtensionVersion = "1.5.8"

@@ -12,11 +12,11 @@
     <string name="dashboard_active">Activo</string>
     <string name="dashboard_top_subs">Más caros</string>
     <string name="dashboard_see_all">Ver todo</string>
-    <string name="dashboard_empty">Sin suscripciones.\nActive las notificaciones bancarias.</string>
+    <string name="dashboard_empty">Sin suscripciones.\nAñada una con el botón +.</string>
     <string name="subs_title">Suscripciones</string>
     <string name="subs_search_hint">Buscar suscripción…</string>
     <string name="subs_empty_title">Sin suscripciones</string>
-    <string name="subs_empty_body">Añada manualmente con +\no active las notificaciones SMS.</string>
+    <string name="subs_empty_body">Añada suscripciones manualmente\ncon el botón + abajo a la derecha.</string>
     <string name="subs_no_results">Sin resultados</string>
     <string name="subs_per_month">/ mes</string>
     <string name="subs_general">General</string>
@@ -37,7 +37,7 @@
     <string name="add_update">Actualizar</string>
     <string name="alerts_title">Alertas</string>
     <string name="alerts_empty_title">Sin alertas</string>
-    <string name="alerts_empty_body">Le notificaremos automáticamente\ncuando cambien los precios.</string>
+    <string name="alerts_empty_body">Aquí aparecerán los recordatorios\nde los próximos pagos.</string>
     <string name="settings_title">Ajustes</string>
     <string name="settings_appearance">APARIENCIA</string>
     <string name="settings_dark_mode">Modo oscuro</string>
@@ -87,14 +87,21 @@
     <string name="onboarding_view_privacy_policy">Ver Política de Privacidad</string>
 
     <!-- Onboarding Features -->
-    <string name="onboarding_feature_1_title">Detección Automática</string>
-    <string name="onboarding_feature_1_desc">Escanea automáticamente sus suscripciones leyendo las notificaciones bancarias.</string>
-    <string name="onboarding_feature_2_title">Alertas de Aumento</string>
-    <string name="onboarding_feature_2_desc">Reciba notificaciones instantáneas cuando aumente el precio de su suscripción.</string>
+    <string name="onboarding_feature_1_title">Gestión Sencilla</string>
+    <string name="onboarding_feature_1_desc">Añada, edite y controle sus suscripciones fácilmente.</string>
+    <string name="onboarding_feature_2_title">Recordatorios de Pago</string>
+    <string name="onboarding_feature_2_desc">Reciba una notificación automática a las 12:00 cuando se acerque un pago.</string>
     <string name="onboarding_feature_3_title">Totalmente Privado</string>
     <string name="onboarding_feature_3_desc">No se envían datos a ningún servidor. Todo permanece en su dispositivo.</string>
 
-    <string name="onboarding_start_button">Conceder Permiso de Notificaciones y Empezar</string>
+    <string name="onboarding_start_button">Empezar</string>
 
     <string name="settings_privacy_policy">Política de Privacidad</string>
+
+    <!-- Previously missing (fell back to Turkish) -->
+    <string name="alerts_clear_all">Borrar todo</string>
+    <string name="alerts_delete">Eliminar</string>
+    <string name="onboarding_continue_manual">Omitir</string>
+    <string name="stats_active_count">Suscripciones activas</string>
+    <string name="stats_monthly_spend">Gasto mensual</string>
 </resources>

@@ -12,11 +12,11 @@
     <string name="dashboard_active">Активных</string>
     <string name="dashboard_top_subs">Самые дорогие</string>
     <string name="dashboard_see_all">Все</string>
-    <string name="dashboard_empty">Подписок ещё нет.\nВключите банковские уведомления.</string>
+    <string name="dashboard_empty">Подписок ещё нет.\nДобавьте подписку кнопкой +.</string>
     <string name="subs_title">Подписки</string>
     <string name="subs_search_hint">Поиск подписок…</string>
     <string name="subs_empty_title">Нет подписок</string>
-    <string name="subs_empty_body">Добавьте вручную через +\nили включите SMS-уведомления.</string>
+    <string name="subs_empty_body">Добавляйте подписки вручную\nкнопкой + в правом нижнем углу.</string>
     <string name="subs_no_results">Результатов нет</string>
     <string name="subs_per_month">/ мес</string>
     <string name="subs_general">Общее</string>
@@ -37,7 +37,7 @@
     <string name="add_update">Обновить</string>
     <string name="alerts_title">Оповещения</string>
     <string name="alerts_empty_title">Нет оповещений</string>
-    <string name="alerts_empty_body">Вы получите уведомление\nпри изменении цен.</string>
+    <string name="alerts_empty_body">Здесь появятся напоминания\nо предстоящих платежах.</string>
     <string name="settings_title">Настройки</string>
     <string name="settings_appearance">ВНЕШНИЙ ВИД</string>
     <string name="settings_dark_mode">Тёмная тема</string>
@@ -87,14 +87,21 @@
     <string name="onboarding_view_privacy_policy">Посмотреть политику конфиденциальности</string>
 
     <!-- Onboarding Features -->
-    <string name="onboarding_feature_1_title">Автоматическое обнаружение</string>
-    <string name="onboarding_feature_1_desc">Автоматически сканирует ваши подписки, считывая банковские уведомления.</string>
-    <string name="onboarding_feature_2_title">Оповещения о повышении цен</string>
-    <string name="onboarding_feature_2_desc">Получайте мгновенные уведомления при изменении стоимости ваших подписок.</string>
+    <string name="onboarding_feature_1_title">Простое управление</string>
+    <string name="onboarding_feature_1_desc">Легко добавляйте, редактируйте и отслеживайте подписки.</string>
+    <string name="onboarding_feature_2_title">Напоминания о платежах</string>
+    <string name="onboarding_feature_2_desc">Получайте автоматическое уведомление в 12:00, когда приближается дата платежа.</string>
     <string name="onboarding_feature_3_title">Полная конфиденциальность</string>
     <string name="onboarding_feature_3_desc">Никакие данные не отправляются на сервер. Всё остается на вашем устройстве.</string>
 
-    <string name="onboarding_start_button">Разрешить уведомления и начать</string>
+    <string name="onboarding_start_button">Начать</string>
 
     <string name="settings_privacy_policy">Политика конфиденциальности</string>
+
+    <!-- Previously missing (fell back to Turkish) -->
+    <string name="alerts_clear_all">Очистить всё</string>
+    <string name="alerts_delete">Удалить</string>
+    <string name="onboarding_continue_manual">Пропустить</string>
+    <string name="stats_active_count">Активные подписки</string>
+    <string name="stats_monthly_spend">Расходы в месяц</string>
 </resources>
