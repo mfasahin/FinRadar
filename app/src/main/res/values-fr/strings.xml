@@ -12,11 +12,11 @@
     <string name="dashboard_active">Actif</string>
     <string name="dashboard_top_subs">Plus chers</string>
     <string name="dashboard_see_all">Voir tout</string>
-    <string name="dashboard_empty">Aucun abonnement.\nActivez les notifications bancaires.</string>
+    <string name="dashboard_empty">Aucun abonnement.\nAjoutez-en un avec le bouton +.</string>
     <string name="subs_title">Abonnements</string>
     <string name="subs_search_hint">Rechercher un abonnement…</string>
     <string name="subs_empty_title">Aucun abonnement</string>
-    <string name="subs_empty_body">Ajoutez via + ou activez\nles notifications SMS.</string>
+    <string name="subs_empty_body">Ajoutez vos abonnements manuellement\navec le bouton + en bas à droite.</string>
     <string name="subs_no_results">Aucun résultat</string>
     <string name="subs_per_month">/ mois</string>
     <string name="subs_general">Général</string>
@@ -37,7 +37,7 @@
     <string name="add_update">Mettre à jour</string>
     <string name="alerts_title">Alertes</string>
     <string name="alerts_empty_title">Aucune alerte</string>
-    <string name="alerts_empty_body">Vous serez notifié automatiquement\nquand les prix changent.</string>
+    <string name="alerts_empty_body">Les rappels des paiements à venir\napparaîtront ici.</string>
     <string name="settings_title">Paramètres</string>
     <string name="settings_appearance">APPARENCE</string>
     <string name="settings_dark_mode">Mode sombre</string>
@@ -87,14 +87,21 @@
     <string name="onboarding_view_privacy_policy">Voir la Politique de Confidentialité</string>
 
     <!-- Onboarding Features -->
-    <string name="onboarding_feature_1_title">Détection Automatique</string>
-    <string name="onboarding_feature_1_desc">Scanne automatiquement vos abonnements en lisant les notifications bancaires.</string>
-    <string name="onboarding_feature_2_title">Alertes de Hausse</string>
-    <string name="onboarding_feature_2_desc">Sois averti instantanément si le prix de ton abonnement augmente.</string>
+    <string name="onboarding_feature_1_title">Gestion Facile</string>
+    <string name="onboarding_feature_1_desc">Ajoutez, modifiez et suivez facilement vos abonnements.</string>
+    <string name="onboarding_feature_2_title">Rappels de Paiement</string>
+    <string name="onboarding_feature_2_desc">Recevez une notification automatique à 12h00 lorsqu\'un paiement approche.</string>
     <string name="onboarding_feature_3_title">Entièrement Privé</string>
     <string name="onboarding_feature_3_desc">Aucune donnée n\'est envoyée à un serveur. Tout reste sur votre appareil.</string>
 
-    <string name="onboarding_start_button">Autoriser les Notifications &amp; Commencer</string>
+    <string name="onboarding_start_button">Commencer</string>
 
     <string name="settings_privacy_policy">Politique de Confidentialité</string>
+
+    <!-- Previously missing (fell back to Turkish) -->
+    <string name="alerts_clear_all">Tout effacer</string>
+    <string name="alerts_delete">Supprimer</string>
+    <string name="onboarding_continue_manual">Passer</string>
+    <string name="stats_active_count">Abonnements actifs</string>
+    <string name="stats_monthly_spend">Dépenses mensuelles</string>
 </resources>

@@ -16,13 +16,13 @@
     <string name="dashboard_active">Active</string>
     <string name="dashboard_top_subs">Most Expensive</string>
     <string name="dashboard_see_all">See All</string>
-    <string name="dashboard_empty">No subscriptions yet.\nEnable bank notifications.</string>
+    <string name="dashboard_empty">No subscriptions yet.\nAdd one with the + button.</string>
 
     <!-- Subscriptions -->
     <string name="subs_title">Subscriptions</string>
     <string name="subs_search_hint">Search subscriptions…</string>
     <string name="subs_empty_title">No Subscriptions</string>
-    <string name="subs_empty_body">Add manually via the + button\nor enable SMS notifications.</string>
+    <string name="subs_empty_body">Add subscriptions manually\nwith the + button at the bottom right.</string>
     <string name="subs_no_results">No results found</string>
     <string name="subs_per_month">/ mo</string>
     <string name="subs_general">General</string>
@@ -47,7 +47,7 @@
     <!-- Alerts -->
     <string name="alerts_title">Alerts</string>
     <string name="alerts_empty_title">No Alerts</string>
-    <string name="alerts_empty_body">You\'ll be notified automatically\nwhen prices change.</string>
+    <string name="alerts_empty_body">Reminders for upcoming payments\nwill appear here.</string>
     <string name="alerts_clear_all">Clear All</string>
     <string name="alerts_delete">Delete</string>
 
@@ -104,15 +104,15 @@
     <string name="onboarding_view_privacy_policy">View Privacy Policy</string>
 
     <!-- Onboarding Features -->
-    <string name="onboarding_feature_1_title">Automatic Detection</string>
-    <string name="onboarding_feature_1_desc">Automatically scans your subscriptions by reading bank notifications.</string>
-    <string name="onboarding_feature_2_title">Price Change Alerts</string>
-    <string name="onboarding_feature_2_desc">Get notified instantly when your subscription price increases.</string>
+    <string name="onboarding_feature_1_title">Easy Management</string>
+    <string name="onboarding_feature_1_desc">Easily add, edit and track your subscriptions.</string>
+    <string name="onboarding_feature_2_title">Payment Reminders</string>
+    <string name="onboarding_feature_2_desc">Get an automatic notification at 12:00 when a payment is coming up.</string>
     <string name="onboarding_feature_3_title">Fully Private</string>
     <string name="onboarding_feature_3_desc">No data is sent to any server. Everything stays on your device.</string>
 
-    <string name="onboarding_start_button">Grant Notification Permission &amp; Start</string>
-    <string name="onboarding_continue_manual">Continue Manually</string>
+    <string name="onboarding_start_button">Start</string>
+    <string name="onboarding_continue_manual">Skip</string>
 
     <string name="settings_privacy_policy">Privacy Policy</string>
 </resources>

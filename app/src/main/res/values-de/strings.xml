@@ -12,11 +12,11 @@
     <string name="dashboard_active">Aktiv</string>
     <string name="dashboard_top_subs">Teuerste Abonnements</string>
     <string name="dashboard_see_all">Alle anzeigen</string>
-    <string name="dashboard_empty">Noch keine Abonnements.\nBankbenachrichtigungen aktivieren.</string>
+    <string name="dashboard_empty">Noch keine Abonnements.\nFügen Sie eines mit + hinzu.</string>
     <string name="subs_title">Abonnements</string>
     <string name="subs_search_hint">Abonnements suchen…</string>
     <string name="subs_empty_title">Keine Abonnements</string>
-    <string name="subs_empty_body">Manuell über + hinzufügen\noder SMS-Benachrichtigungen aktivieren.</string>
+    <string name="subs_empty_body">Fügen Sie Abonnements manuell\nüber die +-Schaltfläche unten rechts hinzu.</string>
     <string name="subs_no_results">Keine Ergebnisse</string>
     <string name="subs_per_month">/ Monat</string>
     <string name="subs_general">Allgemein</string>
@@ -37,7 +37,7 @@
     <string name="add_update">Aktualisieren</string>
     <string name="alerts_title">Benachrichtigungen</string>
     <string name="alerts_empty_title">Keine Benachrichtigungen</string>
-    <string name="alerts_empty_body">Sie werden automatisch benachrichtigt,\nwenn sich Preise ändern.</string>
+    <string name="alerts_empty_body">Erinnerungen an anstehende Zahlungen\nerscheinen hier.</string>
     <string name="settings_title">Einstellungen</string>
     <string name="settings_appearance">ERSCHEINUNGSBILD</string>
     <string name="settings_dark_mode">Dunkelmodus</string>
@@ -87,14 +87,21 @@
     <string name="onboarding_view_privacy_policy">Datenschutzerklärung anzeigen</string>
 
     <!-- Onboarding Features -->
-    <string name="onboarding_feature_1_title">Automatische Erkennung</string>
-    <string name="onboarding_feature_1_desc">Scannt Ihre Abonnements automatisch durch das Lesen von Bankbenachrichtigungen.</string>
-    <string name="onboarding_feature_2_title">Preiswarnungen</string>
-    <string name="onboarding_feature_2_desc">Lassen Sie sich sofort benachrichtigen, wenn sich Ihre Abonnementspreise ändern.</string>
+    <string name="onboarding_feature_1_title">Einfache Verwaltung</string>
+    <string name="onboarding_feature_1_desc">Fügen Sie Ihre Abonnements ganz einfach hinzu, bearbeiten und verfolgen Sie sie.</string>
+    <string name="onboarding_feature_2_title">Zahlungserinnerungen</string>
+    <string name="onboarding_feature_2_desc">Erhalten Sie um 12:00 Uhr automatisch eine Benachrichtigung, wenn eine Zahlung ansteht.</string>
     <string name="onboarding_feature_3_title">Vollständige Privatsphäre</string>
     <string name="onboarding_feature_3_desc">Es werden keine Daten an Server gesendet. Alles bleibt auf Ihrem Gerät.</string>
 
-    <string name="onboarding_start_button">Benachrichtigungsberechtigung erteilen &amp; Starten</string>
+    <string name="onboarding_start_button">Starten</string>
 
     <string name="settings_privacy_policy">Datenschutzerklärung</string>
+
+    <!-- Previously missing (fell back to Turkish) -->
+    <string name="alerts_clear_all">Alle löschen</string>
+    <string name="alerts_delete">Löschen</string>
+    <string name="onboarding_continue_manual">Überspringen</string>
+    <string name="stats_active_count">Aktive Abonnements</string>
+    <string name="stats_monthly_spend">Monatliche Ausgaben</string>
 </resources>

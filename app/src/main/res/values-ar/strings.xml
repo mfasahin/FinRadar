@@ -12,11 +12,11 @@
     <string name="dashboard_active">نشط</string>
     <string name="dashboard_top_subs">الأغلى تكلفة</string>
     <string name="dashboard_see_all">عرض الكل</string>
-    <string name="dashboard_empty">لا توجد اشتراكات بعد.\nفعّل إشعارات البنك.</string>
+    <string name="dashboard_empty">لا توجد اشتراكات بعد.\nأضف اشتراكًا عبر زر +.</string>
     <string name="subs_title">الاشتراكات</string>
     <string name="subs_search_hint">ابحث عن اشتراك…</string>
     <string name="subs_empty_title">لا توجد اشتراكات</string>
-    <string name="subs_empty_body">أضف يدوياً عبر + أو\nفعّل إشعارات الرسائل.</string>
+    <string name="subs_empty_body">أضف اشتراكاتك يدويًا\nعبر زر + في الأسفل.</string>
     <string name="subs_no_results">لا توجد نتائج</string>
     <string name="subs_per_month">/ شهر</string>
     <string name="subs_general">عام</string>
@@ -37,7 +37,7 @@
     <string name="add_update">تحديث</string>
     <string name="alerts_title">التنبيهات</string>
     <string name="alerts_empty_title">لا توجد تنبيهات</string>
-    <string name="alerts_empty_body">ستتلقى إشعاراً تلقائياً\nعند تغيير الأسعار.</string>
+    <string name="alerts_empty_body">ستظهر هنا تذكيرات\nالمدفوعات القادمة.</string>
     <string name="settings_title">الإعدادات</string>
     <string name="settings_appearance">المظهر</string>
     <string name="settings_dark_mode">الوضع الداكن</string>
@@ -87,14 +87,21 @@
     <string name="onboarding_view_privacy_policy">عرض سياسة الخصوصية</string>
 
     <!-- Onboarding Features -->
-    <string name="onboarding_feature_1_title">كشف تلقائي</string>
-    <string name="onboarding_feature_1_desc">يفحص اشتراكاتك تلقائيًا عن طريق قراءة إشعارات البنك.</string>
-    <string name="onboarding_feature_2_title">تنبيهات الزيادة</string>
-    <string name="onboarding_feature_2_desc">احصل على إشعار فور زيادة سعر اشتراكك.</string>
+    <string name="onboarding_feature_1_title">إدارة سهلة</string>
+    <string name="onboarding_feature_1_desc">أضف اشتراكاتك وعدّلها وتابعها بسهولة.</string>
+    <string name="onboarding_feature_2_title">تذكيرات الدفع</string>
+    <string name="onboarding_feature_2_desc">احصل على إشعار تلقائي في الساعة 12:00 عند اقتراب موعد الدفع.</string>
     <string name="onboarding_feature_3_title">خصوصية كاملة</string>
     <string name="onboarding_feature_3_desc">لا يتم إرسال أي بيانات إلى أي خادم. كل شيء يبقى على جهازك.</string>
 
-    <string name="onboarding_start_button">منح إذن الإشعارات والبدء</string>
+    <string name="onboarding_start_button">ابدأ</string>
     
     <string name="settings_privacy_policy">سياسة الخصوصية</string>
+
+    <!-- Previously missing (fell back to Turkish) -->
+    <string name="alerts_clear_all">مسح الكل</string>
+    <string name="alerts_delete">حذف</string>
+    <string name="onboarding_continue_manual">تخطي</string>
+    <string name="stats_active_count">الاشتراكات النشطة</string>
+    <string name="stats_monthly_spend">الإنفاق الشهري</string>
 </resources>

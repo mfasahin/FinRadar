@@ -12,11 +12,11 @@
     <string name="dashboard_active">有効</string>
     <string name="dashboard_top_subs">高額サブスク</string>
     <string name="dashboard_see_all">すべて見る</string>
-    <string name="dashboard_empty">サブスクはまだありません。\n銀行通知をオンにしてください。</string>
+    <string name="dashboard_empty">サブスクはまだありません。\n+ボタンで追加してください。</string>
     <string name="subs_title">サブスク</string>
     <string name="subs_search_hint">サブスクを検索…</string>
     <string name="subs_empty_title">サブスクなし</string>
-    <string name="subs_empty_body">+ボタンで手動追加するか\nSMS通知をオンにしてください。</string>
+    <string name="subs_empty_body">右下の+ボタンから\n手動でサブスクを追加できます。</string>
     <string name="subs_no_results">結果なし</string>
     <string name="subs_per_month">/ 月</string>
     <string name="subs_general">一般</string>
@@ -37,7 +37,7 @@
     <string name="add_update">更新</string>
     <string name="alerts_title">通知</string>
     <string name="alerts_empty_title">通知なし</string>
-    <string name="alerts_empty_body">価格が変更されると自動的に\n通知されます。</string>
+    <string name="alerts_empty_body">支払日が近いサブスクの\nリマインダーがここに表示されます。</string>
     <string name="settings_title">設定</string>
     <string name="settings_appearance">外観</string>
     <string name="settings_dark_mode">ダークモード</string>
@@ -87,14 +87,21 @@
     <string name="onboarding_view_privacy_policy">プライバシーポリシーを表示</string>
 
     <!-- Onboarding Features -->
-    <string name="onboarding_feature_1_title">自動検出</string>
-    <string name="onboarding_feature_1_desc">銀行の通知を読み取ってサブスクリプションを自動的にスキャンします。</string>
-    <string name="onboarding_feature_2_title">値上げアラート</string>
-    <string name="onboarding_feature_2_desc">サブスクリプションの価格が上がったときに即座に通知を受け取ります。</string>
+    <string name="onboarding_feature_1_title">かんたん管理</string>
+    <string name="onboarding_feature_1_desc">サブスクを簡単に追加・編集・管理できます。</string>
+    <string name="onboarding_feature_2_title">支払いリマインダー</string>
+    <string name="onboarding_feature_2_desc">支払日が近づくと12:00に自動で通知します。</string>
     <string name="onboarding_feature_3_title">完全なプライバシー</string>
     <string name="onboarding_feature_3_desc">データがサーバーに送信されることはありません。すべてはデバイス内にあります。</string>
 
-    <string name="onboarding_start_button">通知権限を許可して開始</string>
+    <string name="onboarding_start_button">はじめる</string>
 
     <string name="settings_privacy_policy">プライバシーポリシー</string>
+
+    <!-- Previously missing (fell back to Turkish) -->
+    <string name="alerts_clear_all">すべて削除</string>
+    <string name="alerts_delete">削除</string>
+    <string name="onboarding_continue_manual">スキップ</string>
+    <string name="stats_active_count">有効なサブスク</string>
+    <string name="stats_monthly_spend">月額支出</string>
 </resources>
