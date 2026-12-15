@@ -26,7 +26,7 @@ object AppModule {
     @Singleton
     fun provideAppDatabase(@ApplicationContext context: Context): AppDatabase {
         System.loadLibrary("sqlcipher")
-        val passphrase = SecurityUtils.getDatabasePassphrase(context)
+        val passphrase = SecurityUtils.getDatabasePassphrase(context, AppDatabase.DATABASE_NAME)
         val factory = SupportOpenHelperFactory(passphrase.toByteArray(Charsets.UTF_8))
 
         return Room.databaseBuilder(
